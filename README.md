@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0233-number-of-digit-one) |
+| [0258-add-digits](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0258-add-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1201-ugly-number-iii) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0068-text-justification) |
+| [0258-add-digits](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0258-add-digits) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -456,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
