@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0229-majority-element-ii) |
+| [0260-single-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0260-single-number-iii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1202-smallest-string-with-swaps) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0137-single-number-ii) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0231-power-of-two](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0231-power-of-two) |
+| [0260-single-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0260-single-number-iii) |
 ## Depth-First Search
 |  |
 | ------- |
