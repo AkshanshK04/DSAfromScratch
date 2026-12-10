@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3364-minimum-positive-sum-subarray) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0068-text-justification) |
 | [0258-add-digits](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0258-add-digits) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
