@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0263-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1201-ugly-number-iii) |
