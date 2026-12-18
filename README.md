@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0233-number-of-digit-one](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0264-ugly-number-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1201-ugly-number-iii) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0229-majority-element-ii) |
+| [0264-ugly-number-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0264-ugly-number-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2295-replace-elements-in-an-array) |
 ## String
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0198-house-robber) |
 | [0221-maximal-square](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0221-maximal-square) |
 | [0233-number-of-digit-one](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0233-number-of-digit-one) |
+| [0264-ugly-number-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0264-ugly-number-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3693-climbing-stairs-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3693-climbing-stairs-ii) |
@@ -395,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0215-kth-largest-element-in-an-array) |
+| [0264-ugly-number-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0264-ugly-number-ii) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Merge Sort
 |  |
