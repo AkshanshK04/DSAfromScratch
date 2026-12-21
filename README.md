@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1202-smallest-string-with-swaps) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1201-ugly-number-iii) |
@@ -174,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2295-replace-elements-in-an-array) |
 ## String
@@ -292,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Two Pointers
@@ -326,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0201-bitwise-and-of-numbers-range](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0231-power-of-two](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
 ## Depth-First Search
 |  |
 | ------- |
