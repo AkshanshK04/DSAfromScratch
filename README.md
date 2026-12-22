@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3983-subsequence-after-one-replacement) |
@@ -280,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0179-largest-number) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -484,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0229-majority-element-ii) |
 | [1267-count-servers-that-communicate](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshanshK04/DSAfromScratch/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
