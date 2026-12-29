@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0274-h-index) |
+| [0275-h-index-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0275-h-index-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1202-smallest-string-with-swaps) |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
+| [0275-h-index-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0275-h-index-ii) |
 | [1201-ugly-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Two Pointers
