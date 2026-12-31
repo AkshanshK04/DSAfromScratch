@@ -544,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0210-course-schedule-ii) |
+| [1791-find-center-of-star-graph](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
