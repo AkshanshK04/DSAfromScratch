@@ -318,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AkshanshK04/DSAfromScratch/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Two Pointers
@@ -615,4 +616,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AkshanshK04/DSAfromScratch/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
